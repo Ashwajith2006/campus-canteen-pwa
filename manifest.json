@@ -1,0 +1,9 @@
+{
+  "name": "Campus Canteen",
+  "short_name": "Canteen",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b23a1e",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
